@@ -105,7 +105,7 @@ sf apex run --target-org <alias> --file scripts/seed-data.apex
 
 **Check:** the output has `SEED done - 12 accounts, 12 contacts, 24 cases, 7 products, 8 leads, 6 opportunities`. A second run prints `SEED skipped` and changes nothing. In an org seeded before leads and opportunities were added, a run adds only those (`SEED done - 0 accounts, ... 8 leads, 6 opportunities`). If the org has no `Qualified` lead status, a `SEED note` line says which status the two qualified leads got.
 
-The seed data is a starting point for testing and demos. The SOW has no data migration (SOW 3.1). Don't build anything that depends on specific seed records.
+The seed data is a starting point for testing and demos. The SOW has no data migration (SOW 2.3.1). Don't build anything that depends on specific seed records.
 
 ## Step 7. Check all three orgs
 
@@ -137,7 +137,7 @@ A new Developer Edition comes with an active Case assignment rule named `Standar
 
 ## Step 8. Your project folder in Google Drive
 
-Your project is named after your bootcamp Slack channel, for example `ada-01-bootcamp`. Your project documents live in a Google Drive folder with exactly that name. It holds the SOW, the change order and the client call notes, which are the project artifacts you work from. The SOW sets the scope for the day. The change order is bonus work: it isn't signed, and nothing in it is in scope until both SOW waves are live. The calls covered more than both.
+Your project is named after your bootcamp Slack channel, for example `ada-01-bootcamp`. Your project documents live in a Google Drive folder with exactly that name. It holds the SOW, the change order and the client call notes, which are the project artifacts you work from. The SOW sets the scope for the day. The change order is bonus work: it isn't signed, and nothing in it is in scope until both releases in the SOW are live. The calls covered more than both.
 
 Claude needs the Google Drive connector for this step (Claude settings → Connectors → Google Drive).
 
