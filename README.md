@@ -1,6 +1,6 @@
 # ADA Bootcamp: BrightRoof Solar org setup
 
-Setup kit for the NeuraFlash ADA Bootcamp project. It sets up the three Salesforce orgs each ADA works in, with BrightRoof Solar's existing Service Cloud configuration and seed data, and checks that the features the project needs (including Agentforce) are on.
+Setup kit for the NeuraFlash ADA Bootcamp project. It sets up the three Salesforce orgs each ADA works in, with BrightRoof Solar's existing Service Cloud configuration and seed data, and checks that the features the project needs are on.
 
 BrightRoof Solar is a fictional company. Every name, address and price here is invented for training.
 
@@ -20,9 +20,9 @@ Do this in the few days before the bootcamp, so the scratch orgs are fresh.
 | `br-test` | Scratch org | The test org ADF builds and tests in |
 | `br-uat` | Scratch org | User acceptance testing |
 
-Each org has BrightRoof's existing configuration and 12 accounts, 12 contacts, 24 existing cases and 7 product packages. A check report shows what's on and what isn't.
+Each org has BrightRoof's existing configuration, its four persona permission set groups, and 12 accounts, 12 contacts, 24 existing cases, 7 product packages, 8 leads and 6 opportunities. A check report shows what's on and what isn't.
 
-You also get a Google Drive folder named after your bootcamp Slack channel (for example `ada-01-bootcamp`), with your own copy of the project documents: the SOW, the change order and the client call notes.
+You also get a Google Drive folder named after your bootcamp Slack channel (for example `ada-01-bootcamp`), with your own copy of the project documents: the SOW, the change order (bonus work) and the client call notes.
 
 ## Repo contents
 

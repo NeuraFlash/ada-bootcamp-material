@@ -10,5 +10,12 @@
     "quoteSettings": { "enableQuote": true },
     "entitlementSettings": { "enableEntitlements": true },
     "flowSettings": { "enableFlowDeployAsActiveEnabled": true }
+  },
+  "objectSettings": {
+    "account": { "sharingModel": "private" },
+    "contact": { "sharingModel": "controlledByParent" },
+    "lead": { "sharingModel": "private" },
+    "opportunity": { "sharingModel": "private" },
+    "case": { "sharingModel": "private" }
   }
 }

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>BrightRoof Sales Manager persona. Assign this group to the test user to test as a sales manager. A build adds its own permission set here in source; it never removes a member or replaces the group.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>BR Sales Manager</label>
+    <permissionSets>BR_Sales_Manager_Access</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>
